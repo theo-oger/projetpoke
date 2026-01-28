@@ -1,0 +1,150 @@
+body {
+  font-family: 'Fredoka', sans-serif;
+  background: #f2f7fc;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.navbar {
+  background-color: #ffcb05;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+  height: 50px;
+}
+
+.profile-btn {
+  background-color: #3b4cca;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.profile-btn:hover {
+  background-color: #2a2fa5;
+}
+
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.search-form {
+  margin-bottom: 2rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #3b4cca;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+.list-group {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0.5rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#discussion {
+  background-color: #ffffff;
+  border: 2px solid #3b4cca;
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 2rem auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+#discussion h2 {
+  text-align: center;
+  color: #3b4cca;
+  margin-bottom: 1.5rem;
+}
+
+.form-fil, .form-reponse {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.form-fil input[type="text"],
+.form-reponse textarea {
+  border: 2px solid #3b4cca;
+  border-radius: 10px;
+  padding: 0.7rem;
+  font-size: 1rem;
+}
+
+.form-fil input[type="submit"],
+.form-reponse input[type="submit"] {
+  background-color: #ff0000;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-fil input[type="submit"]:hover,
+.form-reponse input[type="submit"]:hover {
+  background-color: #cc0000;
+}
+
+.fil {
+  background-color: #f8f8ff;
+  border: 2px solid #e0e0e0;
+  border-left: 6px solid #3b4cca;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.fil h3 {
+  color: #3b4cca;
+  margin-top: 0;
+}
+
+.auteur {
+  font-style: italic;
+  color: #888;
+  margin-bottom: 1rem;
+}
+
+.reponses {
+  padding: 1rem;
+  background-color: #e6ecff;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.message {
+  background-color: #ffffff;
+  border: 1px solid #d1d1ff;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.pseudo {
+  font-weight: bold;
+  color: #2a2fa5;
+}
